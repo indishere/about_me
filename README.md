@@ -1,7 +1,8 @@
 > [!IMPORTANT]
-> We have migrated SSH completely to hybrid post quantum cryptography.
+> We have **migrated SSH** completely **to hybrid post-quantum cryptography**.
 >
-> We advice you to do the same.
+> **We advice you to do the same.**
+
 
 # All About Me
 
